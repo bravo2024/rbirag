@@ -1,22 +1,22 @@
 {
-  "built_at": "2026-12-01T17:25:21",
+  "built_at": "2026-12-04T02:02:36",
   "chunk_words": [
     120,
     380
   ],
   "docs_types": {
-    "amendment_direction": 26,
-    "master_direction": 386,
+    "amendment_direction": 28,
+    "master_direction": 387,
     "notification": 8,
     "other": 20,
     "scheme": 4
   },
   "embed_model": "BAAI/bge-small-en-v1.5",
-  "n_chunks": 15520,
-  "n_docs": 444,
+  "n_chunks": 15596,
+  "n_docs": 447,
   "sources": {
-    "backfill": 401,
-    "rss": 43
+    "backfill": 402,
+    "rss": 45
   },
-  "version": "v1-95b5f948c1"
+  "version": "v1-9c954bc49d"
 }
