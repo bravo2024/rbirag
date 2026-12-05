@@ -2,10 +2,10 @@
   "encoder": "BAAI/bge-small-en-v1.5",
   "fingerprint": {
     "algo": "sha256(chunk_id|text_hash)",
-    "n": 15596,
-    "sha256": "7eff186731a117291e363b720c5bb041e65e0d52bb0fe51dfb7d71c5a0cae6f5"
+    "n": 15629,
+    "sha256": "147ded4c092a53f0a981e813649e8a54648ee034a4b0f7fd8defa082e618217e"
   },
-  "n": 15596,
+  "n": 15629,
   "dim": 384,
   "storage": "flat_fp16"
 }
